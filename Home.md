@@ -83,6 +83,7 @@ For example, I searched for `ptpov_r97.rmdl`
 3. Export Assests
 
 &emsp; Once you find the asset you want, you can double-click it to export it or click the `Export` to choose the method you want to export the asset.
+
 ![RSX_ScreenShot_0](https://github.com/user-attachments/assets/a9d95cd4-7fe5-4c63-8388-9c0c91920cb7)
 
 <details>
