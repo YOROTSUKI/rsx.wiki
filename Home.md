@@ -70,7 +70,7 @@ Go to the [release](https://github.com/r-ex/rsx/releases) page to download the l
 2. Find Assests
 
 &emsp; You need to enter the name of the asset you want to search for. If you don't know the name of the asset you need, you can search [here](https://biast12.info/skintranslator)
-For example, I searched for ptpov_r97.rmdl
+For example, I searched for `ptpov_r97.rmdl`
 ![RSX_ScreenShot](https://github.com/user-attachments/assets/20a5a9f8-3333-4945-88d6-914788f933e7)
 
 <details>
