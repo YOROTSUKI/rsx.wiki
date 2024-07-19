@@ -6,9 +6,6 @@ RSX is an asset extraction tool for games made with the Respawn Source Engine (T
 <details>
     <summary>中文</summary>
 
-
-### 什么是RSX?
-
 RSX 是一款资产提取工具，适用于使用 重生 - 起源1 引擎制作的游戏（Titanfall、Titanfall 2、Apex Legends）
 </details>
 
